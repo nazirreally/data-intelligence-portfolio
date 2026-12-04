@@ -18,3 +18,9 @@ CSP restricts external fetches to GitHub and World Bank; WebAssembly enabled for
 
 ## V0.4 candidate
 Energy intelligence, historical country comparisons, map navigation, paginated search and sort, SQL highlighting, schema previews, query timing, CSV, charts and responsive workspace navigation. No paid services. Run npm test and npm run build:static; browser CI must pass before promotion. API failure is explicit; no invented observations.
+
+## V0.5 candidate
+Ten source-linked case studies, original repository visual assets (Netflix visual summary and lakehouse architecture, not screenshots), demo gallery with published dashboard links, skills evidence, printable CV and text download, contact route and grouped workspace navigation. Public email/LinkedIn and unverified employment/certifications omitted. Build generates canonical metadata, social SVG, robots.txt and sitemap for the current workers.dev origin; set PUBLIC_SITE_URL when migrating to a custom domain. SVG social previews may not be supported by all platforms. Existing analytics and SQL retained. Run unit tests, static build and browser regression tests before release.
+
+## V0.5.2 — original technology logos
+The technology grid uses twelve locally vendored, unmodified brand SVGs from Microsoft PowerBI-Icons, Delta Lake's repository, Devicon and the gilbarbara/logos collection. The source repository, original path and Git blob SHA are preserved in scripts/brand-artwork.json and the generated /assets/icons/manifest.json. SQL is represented by SQLite, the actual browser database engine; PySpark uses the Apache Spark mark. White neutral logo plates preserve original colours and dark-logo contrast. All marks belong to their respective owners; use is for technology identification, not endorsement. Lucide handles non-brand interface controls. No CDN or generic technology fallbacks. Regression tests verify source provenance, availability and interactions.

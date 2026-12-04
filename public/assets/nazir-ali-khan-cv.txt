@@ -1,0 +1,28 @@
+NAZIR ALI KHAN
+Data Analytics | Data Engineering | Business Intelligence
+Karachi, Pakistan | https://github.com/nazirreally
+Portfolio: https://data-intelligence-portfolio.nazirreally.workers.dev/
+
+PROFILE
+Petroleum engineering graduate developing reproducible data pipelines, analytical applications and interactive reporting tools.
+
+EDUCATION
+BE Petroleum Engineering, NED University of Engineering & Technology, 2018.
+
+TECHNICAL SKILLS
+SQL, Python, R, PySpark, Delta Lake, dbt, data validation, ETL, Docker, pandas, Plotly, Git, GitHub Actions, Cloudflare static hosting.
+
+SELECTED INDEPENDENT PROJECTS
+Rideshare Lakehouse — Seed deterministic JSONL events; use insert-only Bronze MERGE, validation/quarantine and version-aware Silver MERGE; build incremental facts and rebuild affected analytical marts.
+https://data-intelligence-portfolio.nazirreally.workers.dev/projects/rideshare-lakehouse/
+
+Cohort Retention Lab — Validate events, build monthly cohorts, use maturity masks and size-weighted age summaries; separate activity from recognized revenue and ARPU.
+https://data-intelligence-portfolio.nazirreally.workers.dev/projects/cohort-retention-lab/
+
+Energy Transition Atlas — Join observed electricity and emissions indicators on ISO3 and calendar year; examine raw/indexed trends, coverage and adjacent-year renewable/fossil share changes.
+https://data-intelligence-portfolio.nazirreally.workers.dev/projects/energy-transition-atlas/
+
+Schema Drift Guard — Stream CSV/gzip records, version observed schema, compare contracts, apply column policies and return machine-readable findings or HTML reports.
+https://data-intelligence-portfolio.nazirreally.workers.dev/projects/schema-drift-guard/
+
+This public project-based profile is not a complete employment CV. Employment history and earned professional certifications require confirmation.
