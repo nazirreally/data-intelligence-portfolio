@@ -18,3 +18,6 @@ CSP restricts external fetches to GitHub and World Bank; WebAssembly enabled for
 
 ## V0.4 candidate
 Energy intelligence, historical country comparisons, map navigation, paginated search and sort, SQL highlighting, schema previews, query timing, CSV, charts and responsive workspace navigation. No paid services. Run npm test and npm run build:static; browser CI must pass before promotion. API failure is explicit; no invented observations.
+
+## V0.5 candidate
+Ten source-linked case studies, original repository visual assets (Netflix visual summary and lakehouse architecture, not screenshots), demo gallery with published dashboard links, skills evidence, printable CV and text download, contact route and grouped workspace navigation. Public email/LinkedIn and unverified employment/certifications omitted. Build generates canonical metadata, social SVG, robots.txt and sitemap for the current workers.dev origin; set PUBLIC_SITE_URL when migrating to a custom domain. SVG social previews may not be supported by all platforms. Existing analytics and SQL retained. Run unit tests, static build and browser regression tests before release.
