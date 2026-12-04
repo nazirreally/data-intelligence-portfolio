@@ -1,6 +1,6 @@
 {
   "name": "data-intelligence-portfolio",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "private": true,
   "type": "module",
   "scripts": {
@@ -21,7 +21,6 @@
   },
   "devDependencies": {
     "wrangler": "^4.0.0",
-    "simple-icons": "11.15.0",
     "lucide-static": "0.468.0"
   },
   "engines": {
