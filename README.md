@@ -15,3 +15,6 @@ Node 22.12+; npm install; npm run build:static; npx wrangler deploy. Cloudflare 
 World Bank API https://datahelpdesk.worldbank.org/knowledgebase/articles/889392 ; Natural Earth https://www.naturalearthdata.com/ via world-atlas 2.0.2; SQLite via sql.js 1.13.0; project evidence via linked repositories. No precise visitor locations, tracking scripts or credentials. Globe links are illustrative. Geographic boundaries generalized, not a legal boundary statement.
 ## Security and limitations
 CSP restricts external fetches to GitHub and World Bank; WebAssembly enabled for SQLite, same-origin worker. Queries local, no backend database, and no production SLA claims. Native Python/R, full verified employment CV, full contribution calendar and mobile/browser performance/security verification remain future work.
+
+## V0.4 candidate
+Energy intelligence, historical country comparisons, map navigation, paginated search and sort, SQL highlighting, schema previews, query timing, CSV, charts and responsive workspace navigation. No paid services. Run npm test and npm run build:static; browser CI must pass before promotion. API failure is explicit; no invented observations.
