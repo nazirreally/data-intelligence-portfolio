@@ -1,0 +1,6 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "data-intelligence-portfolio",
+  "compatibility_date": "2026-12-04",
+  "assets": { "directory": "./dist" }
+}
